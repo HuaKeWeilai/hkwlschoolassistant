@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cp_blue">#3BA5F5</color>
+    <color name="cp_blue_dark">#12408C</color>
+    <color name="cp_cyan">#22C9D8</color>
+
+    <style name="Theme.ClassPilot" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cp_blue</item>
+        <item name="colorSecondary">@color/cp_cyan</item>
+    </style>
+</resources>
