@@ -68,7 +68,7 @@ object QuietController {
 
         if (quiet) {
             if (!sp.getBoolean(KEY_SAVED, false)) {
-                val prev = notificationManager(ctx).interruptionFilter
+                val prev = notificationManager(ctx).currentInterruptionFilter
                 sp.edit().putInt(KEY_PREV, prev).putBoolean(KEY_SAVED, true).apply()
             }
             setFilter(ctx, mode)

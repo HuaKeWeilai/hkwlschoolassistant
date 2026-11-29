@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ClassPilot" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cp_blue</item>
+        <item name="colorSecondary">@color/cp_cyan</item>
+        <item name="android:windowBackground">@color/cp_bg</item>
+        <item name="android:statusBarColor">@color/cp_bg</item>
+        <item name="android:navigationBarColor">@color/cp_bg</item>
+    </style>
+</resources>

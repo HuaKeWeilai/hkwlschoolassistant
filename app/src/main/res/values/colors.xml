@@ -1,11 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- 品牌三色 -->
     <color name="cp_blue">#3BA5F5</color>
     <color name="cp_blue_dark">#12408C</color>
     <color name="cp_cyan">#22C9D8</color>
 
-    <style name="Theme.ClassPilot" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/cp_blue</item>
-        <item name="colorSecondary">@color/cp_cyan</item>
-    </style>
+    <!-- 语义色 · 浅色 -->
+    <color name="cp_bg">#F5F7FB</color>
+    <color name="cp_surface">#FFFFFF</color>
+    <color name="cp_surface_alt">#EEF2F8</color>
+    <color name="cp_text_primary">#14181F</color>
+    <color name="cp_text_secondary">#4E5665</color>
+    <color name="cp_text_muted">#98A0AE</color>
+    <color name="cp_divider">#E8ECF3</color>
+    <color name="cp_accent">#3BA5F5</color>
+    <color name="cp_accent_text">#12408C</color>
+    <color name="cp_accent_soft">#E8F3FF</color>
+    <color name="cp_hero_start">#3BA5F5</color>
+    <color name="cp_hero_end">#12408C</color>
+    <color name="cp_success">#1F9D66</color>
+    <color name="cp_danger">#D9534F</color>
+    <color name="cp_warn">#E8973A</color>
+    <color name="cp_on_accent">#FFFFFF</color>
 </resources>

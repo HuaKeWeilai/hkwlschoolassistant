@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "hkwl-classpilot"
+rootProject.name = "hkwl-campus"
 include(":app")

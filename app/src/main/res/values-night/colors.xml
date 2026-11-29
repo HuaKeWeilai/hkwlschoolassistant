@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 语义色 · 深色 -->
+    <color name="cp_bg">#0D1015</color>
+    <color name="cp_surface">#161B23</color>
+    <color name="cp_surface_alt">#1E242E</color>
+    <color name="cp_text_primary">#EDF0F5</color>
+    <color name="cp_text_secondary">#A9B2C0</color>
+    <color name="cp_text_muted">#6D7686</color>
+    <color name="cp_divider">#252B36</color>
+    <color name="cp_accent">#56B4F7</color>
+    <color name="cp_accent_text">#7EC6FF</color>
+    <color name="cp_accent_soft">#16293D</color>
+    <color name="cp_hero_start">#2C7FC8</color>
+    <color name="cp_hero_end">#12325C</color>
+    <color name="cp_success">#4CC38A</color>
+    <color name="cp_danger">#F07C78</color>
+    <color name="cp_warn">#F0B46A</color>
+    <color name="cp_on_accent">#FFFFFF</color>
+    <color name="cp_shadow">#33000000</color>
+</resources>
