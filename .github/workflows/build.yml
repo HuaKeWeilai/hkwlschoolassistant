@@ -1,0 +1,41 @@
+name: Build APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # offline = 离线分享码（默认）；server = 短编号 + 短链接
+        mode: [ offline, server ]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Build debug APK (${{ matrix.mode }})
+        run: gradle assembleDebug --no-daemon -PshareMode=${{ matrix.mode }}
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: HKWL-SchoolAssistant-1.2.2-${{ matrix.mode }}-debug
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+
