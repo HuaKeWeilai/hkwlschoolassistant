@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  注意：组件名全部写绝对类名（cn.hkwl1.schoolassistant.xxx）。
+  这样用 APKTool 之类的工具改包名（applicationId / manifest 的 package）后，
+  组件仍然指向 dex 里真实的类，不会一启动就 ClassNotFoundException 闪退。
+-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
@@ -6,8 +11,13 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
 
     <application
+        android:name="cn.hkwl1.schoolassistant.App"
         android:allowBackup="true"
         android:icon="@drawable/ic_launcher"
         android:label="@string/app_name"
@@ -16,7 +26,7 @@
         android:theme="@style/Theme.ClassPilot">
 
         <activity
-            android:name=".MainActivity"
+            android:name="cn.hkwl1.schoolassistant.MainActivity"
             android:exported="true"
             android:launchMode="singleTop">
             <intent-filter>
@@ -25,16 +35,21 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name="cn.hkwl1.schoolassistant.share.ScanActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
         <receiver
-            android:name=".auto.BoundaryReceiver"
+            android:name="cn.hkwl1.schoolassistant.auto.BoundaryReceiver"
             android:exported="false" />
 
         <receiver
-            android:name=".auto.TaskAlarmReceiver"
+            android:name="cn.hkwl1.schoolassistant.auto.TaskAlarmReceiver"
             android:exported="false" />
 
         <receiver
-            android:name=".auto.BootReceiver"
+            android:name="cn.hkwl1.schoolassistant.auto.BootReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
